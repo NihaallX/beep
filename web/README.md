@@ -27,3 +27,5 @@ Vercel documentation checked 2026-12-09: without Fluid Compute, Hobby functions 
 ## Data provenance
 
 `data/` is build-time JSON copied from `output.csv`, `reference_labels.csv`, `support_messages_200.csv`, `output_llm_drafts_raw.csv`, `token_usage_draft_run.csv`, and the measured README cost figures. The agreement shown is against my own keyword-rule check, not Beep's ground truth labels. The final ten drafts were hand-corrected because raw LLM drafts violated policy.
+
+The page currently shows final-code rerun costs: $0.07212275 per 1,000 for tagging only and $0.32518875 per 1,000 for tagging plus one draft per message. These use 19,844 prompt + 11,093 completion tokens for the rerun, 3,385 prompt + 1,991 completion tokens for the ten-draft measurement, and Groq prices of $0.33/$0.71 per million input/output tokens checked 2026-12-09. The earlier first tagging run was $0.06549305 per 1,000; failed 429 calls are excluded.

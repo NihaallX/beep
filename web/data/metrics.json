@@ -22,18 +22,18 @@
     "M024"
   ],
   "costs": {
-    "taggingPer1000": 0.06549305,
-    "taggingPlusDraftPer1000": 0.31855905,
-    "taggingPromptTokens": 18524,
-    "taggingCompletionTokens": 9839,
+    "taggingPer1000": 0.07212275,
+    "taggingPlusDraftPer1000": 0.32518875,
+    "taggingPromptTokens": 19844,
+    "taggingCompletionTokens": 11093,
     "draftPromptTokens": 3385,
     "draftCompletionTokens": 1991,
     "inputPrice": 0.33,
     "outputPrice": 0.71,
     "source": "https://console.groq.com/docs/models",
-    "date": "2026-12-08",
-    "formula": "Tagging: (18,524/1M*$0.33)+(9,839/1M*$0.71)=$0.01309861 for 200, then x5=$0.06549305 per 1,000. Drafting: (3,385/1M*$0.33)+(1,991/1M*$0.71)=$0.00253066 for 10, average x1,000, plus tagging=$0.31855905.",
-    "note": "Failed 429 calls are excluded. GPT-OSS reasoning tokens count as completion tokens. Older 22-response draft runs are excluded."
+    "date": "2026-12-09",
+    "formula": "Final-code rerun tagging: (19,844/1M*$0.33)+(11,093/1M*$0.71)=$0.01442455 for 200, then x5=$0.07212275 per 1,000. Drafting: (3,385/1M*$0.33)+(1,991/1M*$0.71)=$0.00253066 for 10, average x1,000, plus rerun tagging=$0.32518875.",
+    "note": "These final-code figures replace the earlier first-run tagging figures. Failed 429 calls are excluded. GPT-OSS reasoning tokens count as completion tokens. Older 22-response draft runs are excluded."
   },
   "limits": [
     "Sandbox network calls initially failed with APIConnectionError.",

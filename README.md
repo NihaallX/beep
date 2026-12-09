@@ -15,6 +15,13 @@ python workflow.py --model openai/gpt-oss-120b
 python check.py
 ```
 
+On Linux/macOS:
+
+```bash
+export GROQ_API_KEY=your-key
+python workflow.py --model openai/gpt-oss-120b
+```
+
 `--offline` is only a keyword-classifier sanity mode, not the submitted workflow.
 
 ## Verification
@@ -27,7 +34,25 @@ Manually reviewed: __ of 200, disagreed with __
 
 ## Cost per 1,000 messages
 
-> Tagging only: about $0.065. Tagging plus an LLM-drafted reply for every message: about $0.32. Worked out from measured tokens on `openai/gpt-oss-120b`: tagging used 18,524 input and 9,839 output tokens for 200 messages; drafting used 3,385 input and 1,991 output tokens for 10 replies. At $0.33 / $0.71 per million input / output tokens (Groq pricing page, checked 8 Dec 2026), that's $0.0131 per 200 tags and $0.000253 per draft. Failed 429 calls and earlier draft attempts are not counted, and reasoning tokens are included in output tokens. In practice only a fraction of messages need a drafted reply, so the real cost is closer to the tagging-only figure.
+Prices checked 2026-12-09 at https://console.groq.com/docs/models: $0.33 per 1M input tokens and $0.71 per 1M output tokens.
+
+Final-code rerun: 19,844 prompt + 11,093 completion tokens for 200 messages.
+
+```text
+Rerun tagging for 200 = (19,844/1M*$0.33) + (11,093/1M*$0.71) = $0.01442455
+Final-code tagging-only per 1,000 = $0.01442455 * 5 = $0.07212275
+```
+
+One-draft estimate uses the measured 10-draft run: 3,385 prompt + 1,991 completion tokens over 10 calls.
+
+```text
+10 drafts = (3,385/1M*$0.33) + (1,991/1M*$0.71) = $0.00253066
+Final-code tagging + one draft per message per 1,000
+= $0.07212275 + ($0.00253066/10 * 1,000)
+= $0.32518875
+```
+
+The earlier first tagging run used 18,524 prompt + 9,839 completion tokens and cost $0.06549305 per 1,000 for tagging only. Failed 429 calls and older draft attempts are excluded; reasoning tokens count as completion tokens. In practice only a fraction of messages need a draft, so real usage is closer to tagging-only.
 
 ## What broke / limits
 
