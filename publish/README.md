@@ -25,41 +25,19 @@ Each final draft is under 60 words, has no emoji, and has no Devanagari characte
 
 Manually reviewed: __ of 200, disagreed with __
 
-## Cost
+## Cost per 1,000 messages
 
-Prices checked 2026-12-08 at https://console.groq.com/docs/models: $0.33 per 1M input tokens and $0.71 per 1M output tokens.
+> Tagging only: about $0.065. Tagging plus an LLM-drafted reply for every message: about $0.32. Worked out from measured tokens on `openai/gpt-oss-120b`: tagging used 18,524 input and 9,839 output tokens for 200 messages; drafting used 3,385 input and 1,991 output tokens for 10 replies. At $0.33 / $0.71 per million input / output tokens (Groq pricing page, checked 8 Dec 2026), that's $0.0131 per 200 tags and $0.000253 per draft. Failed 429 calls and earlier draft attempts are not counted, and reasoning tokens are included in output tokens. In practice only a fraction of messages need a drafted reply, so the real cost is closer to the tagging-only figure.
 
-Formula: `cost = prompt_tokens/1M * input_price + completion_tokens/1M * output_price`.
+## What broke / limits
 
-Tagging: 18,524 prompt + 9,839 completion tokens over 200 messages and 20 successful calls.
-
-```text
-200-message tagging = (18,524/1M*$0.33) + (9,839/1M*$0.71) = $0.01309861
-tagging-only per 1,000 = $0.01309861 * 5 = $0.06549305
-```
-
-Drafting: 3,385 prompt + 1,991 completion tokens over 10 successful calls.
-
-```text
-10 drafts = (3,385/1M*$0.33) + (1,991/1M*$0.71) = $0.00253066
-tagging + one draft per message per 1,000
-= $0.06549305 + ($0.00253066/10 * 1,000)
-= $0.31855905
-```
-
-Failed 429 calls are not included. GPT-OSS reasoning tokens count as completion tokens. The earlier 22 draft responses from older prompts are excluded.
-
-## What broke / what I couldn't do
-
-- Sandbox network calls first failed with a network/proxy `APIConnectionError`.
-- `llama-3.3-70b-versatile` returned HTTP 404 for this key.
-- GPT-OSS JSON mode returned HTTP 400 until the word “json” was added to the messages.
-- The 8,000 TPM free/developer-tier limit caused 42 failed HTTP 429 calls in the final live log: 16 tagging and 26 drafting. The workflow now uses batches of 10 and server-guided backoff.
-- A backoff `UnboundLocalError` occurred when the exception variable was used outside its `except` scope; it was fixed.
-- The draft prompt was tightened more than once, but raw drafts still violated policy with invented timelines/features/requests, an immediate check/unlock promise, placement claims, and Devanagari in a Roman-script reply.
-- I hand-corrected the final ten `draft_reply` values; raw drafts remain in `output_llm_drafts_raw.csv`.
-
-True limits: only a sample of tags was manually checked by me; no purchase date or watch-percentage data exists, so refund replies only state policy and ask for details; employer labels may differ on the “amount deducted, access nahi mila” and “paisa kat gaya but course nahi khula” template (about 10 messages, tagged `payment_failed` rather than `course_access`).
+- The first Groq calls failed because of a sandbox network block.
+- `llama-3.3-70b-versatile` returned 404 for my key, so I switched to `gpt-oss-120b`.
+- JSON mode returned 400 until the prompt contained the word "json".
+- The free tier's 8,000 tokens-per-minute limit caused 42 failed 429 calls. I cut the batch size to 10 and added server-delay backoff, which also exposed an UnboundLocalError in my own retry code.
+- The model's draft replies repeatedly broke the policy: invented timelines ("57 working days"), invented features, promises to check immediately, and Devanagari in a Roman-script reply. I tightened the draft prompt several times and it still wasn't clean, so I threw the LLM drafts away and wrote the final 10 by hand. The raw drafts are in the repo.
+- I did not have Beep's labels. I compared against a keyword-rule check I wrote myself, so the 200/200 agreement only shows the LLM agrees with my reading. The least certain labels are "amount deducted, access nahi mila" / "paisa kat gaya but course nahi khula" (payment_failed vs course_access), and "where do I find my purchased course".
+- Refund replies can only state the policy and ask for details, because there's no purchase date or watch-percentage data.
 
 
 ## Reproducibility
