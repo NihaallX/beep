@@ -1,0 +1,1002 @@
+[
+  {
+    "message_id": "M001",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M002",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M003",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M004",
+    "intent": "stop_messages",
+    "draft_reply": "Aapke messages ab band kar diye gaye hain."
+  },
+  {
+    "message_id": "M005",
+    "intent": "certificate_not_received",
+    "draft_reply": "Namaste! Final test pass karne ke 24 ghante ke andar aapka certificate issue ho jaata hai. Naam me correction chahiye to usme 48 ghante lagte hain. Dhanyavaad."
+  },
+  {
+    "message_id": "M006",
+    "intent": "login_issue",
+    "draft_reply": "Namaste, OTP nahi mil raha, iske liye sorry. Kripya apna registered phone number ya email batayein, taaki hamari team login me madad kar sake."
+  },
+  {
+    "message_id": "M007",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M008",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M009",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M010",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M011",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M012",
+    "intent": "refund_request",
+    "draft_reply": "Namaste! Purchase ke 7 din ke andar, agar aapne course ka 30% se kam dekha hai, to full refund milta hai. Kripya batayein aapne kitna course dekha hai. Eligible na hone par hum course switch kar sakte hain."
+  },
+  {
+    "message_id": "M013",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M014",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M015",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M016",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M017",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M018",
+    "intent": "payment_failed",
+    "draft_reply": "Sorry for the trouble. If the money was debited, it will be auto-reversed within 5-7 working days. Please share your UPI transaction ID."
+  },
+  {
+    "message_id": "M019",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M020",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M021",
+    "intent": "price_question",
+    "draft_reply": "Namaste! Data Analytics Pro ki price Rs 1,499 hai, baaki courses Rs 249 per course hain. Abhi koi discount code ya EMI available nahi hai. Dhanyavaad."
+  },
+  {
+    "message_id": "M022",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M023",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M024",
+    "intent": "price_question",
+    "draft_reply": "Namaste! Data Analytics Pro Rs 1,499 ka hai. Abhi EMI available nahi hai, aur koi discount code bhi nahi hai. Dhanyavaad."
+  },
+  {
+    "message_id": "M025",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M026",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M027",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M028",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M029",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M030",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M031",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M032",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M033",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M034",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M035",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M036",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M037",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M038",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M039",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M040",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M041",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M042",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M043",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M044",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M045",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M046",
+    "intent": "job_guarantee_question",
+    "draft_reply": "Namaste! Hum job, placement ya internship ki guarantee nahi dete. Course aapko skills, practice aur certificate deta hai. Dhanyavaad."
+  },
+  {
+    "message_id": "M047",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M048",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M049",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M050",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M051",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M052",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M053",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M054",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M055",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M056",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M057",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M058",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M059",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M060",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M061",
+    "intent": "course_access",
+    "draft_reply": "Sorry for the trouble. Could you please share your registered email or phone number and your payment details, so our team can check your course access?"
+  },
+  {
+    "message_id": "M062",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M063",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M064",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M065",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M066",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M067",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M068",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M069",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M070",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M071",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M072",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M073",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M074",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M075",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M076",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M077",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M078",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M079",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M080",
+    "intent": "payment_failed",
+    "draft_reply": "Namaste! Agar paisa debit hua hai to auto-reversal 5-7 working days me ho jaata hai. Kripya apna UPI transaction ID bhej dein. Dhanyavaad."
+  },
+  {
+    "message_id": "M081",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M082",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M083",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M084",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M085",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M086",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M087",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M088",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M089",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M090",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M091",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M092",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M093",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M094",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M095",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M096",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M097",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M098",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M099",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M100",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M101",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M102",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M103",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M104",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M105",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M106",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M107",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M108",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M109",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M110",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M111",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M112",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M113",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M114",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M115",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M116",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M117",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M118",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M119",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M120",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M121",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M122",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M123",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M124",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M125",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M126",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M127",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M128",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M129",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M130",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M131",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M132",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M133",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M134",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M135",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M136",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M137",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M138",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M139",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M140",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M141",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M142",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M143",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M144",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M145",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M146",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M147",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M148",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M149",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M150",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M151",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M152",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M153",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M154",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M155",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M156",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M157",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M158",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M159",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M160",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M161",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M162",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M163",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M164",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M165",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M166",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M167",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M168",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M169",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M170",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M171",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M172",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M173",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M174",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M175",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M176",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M177",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M178",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M179",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M180",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M181",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M182",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M183",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M184",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M185",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M186",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M187",
+    "intent": "refund_request",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M188",
+    "intent": "login_issue",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M189",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M190",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M191",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M192",
+    "intent": "course_access",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M193",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M194",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M195",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M196",
+    "intent": "certificate_not_received",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M197",
+    "intent": "price_question",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M198",
+    "intent": "payment_failed",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M199",
+    "intent": "stop_messages",
+    "draft_reply": ""
+  },
+  {
+    "message_id": "M200",
+    "intent": "job_guarantee_question",
+    "draft_reply": ""
+  }
+]

@@ -1,0 +1,11 @@
+.env
+web/.env.local
+token_usage.csv
+failed_batches.log
+*.log
+token_usage*.csv
+output_offline.csv
+output_rerun.csv
+__pycache__/
+web/node_modules/
+web/.next/

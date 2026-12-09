@@ -1,0 +1,47 @@
+{
+  "intentDistribution": {
+    "price_question": 34,
+    "job_guarantee_question": 23,
+    "stop_messages": 33,
+    "certificate_not_received": 24,
+    "login_issue": 25,
+    "payment_failed": 19,
+    "refund_request": 26,
+    "course_access": 16
+  },
+  "pickedIds": [
+    "M018",
+    "M080",
+    "M012",
+    "M005",
+    "M006",
+    "M061",
+    "M021",
+    "M046",
+    "M004",
+    "M024"
+  ],
+  "costs": {
+    "taggingPer1000": 0.06549305,
+    "taggingPlusDraftPer1000": 0.31855905,
+    "taggingPromptTokens": 18524,
+    "taggingCompletionTokens": 9839,
+    "draftPromptTokens": 3385,
+    "draftCompletionTokens": 1991,
+    "inputPrice": 0.33,
+    "outputPrice": 0.71,
+    "source": "https://console.groq.com/docs/models",
+    "date": "2026-12-08",
+    "formula": "Tagging: (18,524/1M*$0.33)+(9,839/1M*$0.71)=$0.01309861 for 200, then x5=$0.06549305 per 1,000. Drafting: (3,385/1M*$0.33)+(1,991/1M*$0.71)=$0.00253066 for 10, average x1,000, plus tagging=$0.31855905.",
+    "note": "Failed 429 calls are excluded. GPT-OSS reasoning tokens count as completion tokens. Older 22-response draft runs are excluded."
+  },
+  "limits": [
+    "Sandbox network calls initially failed with APIConnectionError.",
+    "Llama returned HTTP 404 for this key.",
+    "GPT-OSS JSON mode required the word json in messages.",
+    "The 8,000 TPM limit caused 42 failed HTTP 429 calls: 16 tagging and 26 drafting.",
+    "A backoff UnboundLocalError occurred and was fixed.",
+    "Raw LLM drafts violated policy; final drafts were hand-corrected.",
+    "Only a sample of tags was manually checked. Employer labels may differ on ambiguous payment/access messages."
+  ]
+}
